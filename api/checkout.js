@@ -15,7 +15,7 @@ const PRODUCTOS = {
   "a-3x500": { title: "Aceite de Oliva Virgen Extra · 3 × Botella 500 ml",             tarjeta: 63500 },
   "a-2l":    { title: "Aceite de Oliva Virgen Extra · Botella 2 L",                    tarjeta: 72500 },
   "a-5l":    { title: "Aceite de Oliva Virgen Extra · Bidón 5 L",                      tarjeta: 143500 },
-  "m-2l2l":  { title: "Promo Mixta · Aceite de Oliva 2 L + Vinagre de Sidra 2 L",       tarjeta: 88000 },
+  "m-2l2l":  { title: "Promo Mixta · Aceite de Oliva 2 L + Vinagre de Sidra 2 L",       tarjeta: 108000 },
   "m-2v1a":  { title: "Promo Mixta · 2 Vinagres 500 ml + 1 Aceite 500 ml",             tarjeta: 50000 },
   "m-3v3a":  { title: "Promo Mixta · 3 Vinagres 500 ml + 3 Aceites 500 ml",            tarjeta: 97000 },
   "m-5l5l":  { title: "Promo Mixta · Bidón Aceite 5 L + Bidón Vinagre 5 L",            tarjeta: 190000 },
